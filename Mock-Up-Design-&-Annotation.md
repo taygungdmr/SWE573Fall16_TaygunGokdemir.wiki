@@ -24,10 +24,10 @@ User enters the main page  - also accessible via home icon on the top right corn
 
 ![](http://i.imgur.com/vqbfn8C.jpg)
 
-User can select four meals listed such as Breakfast, Lunch, Dinner and Snacks. Then user searchs for the food related to that meal and assigns quantity per food. User can create a whole new meal or selects a meal already saved. (**Figure 4**) User hits button "show" and sees the nutrition intake chart. (**Figure 5**) 
+User can select four meals listed such as Breakfast, Lunch, Dinner and Snacks. Then user searchs for the food related to that meal and assigns quantity per food. User can create a whole new meal or selects a meal already saved. (**Figure 4**) User hits button "show" and sees the nutrition intake chart. User hits button "back" returns to My Food. (**Figure 5**) 
 
 ![](http://i.imgur.com/BO5HHDV.jpg)
 
 ![](http://i.imgur.com/UoCw4az.jpg)
 
-User selects activity type and then selects an activity related to it and sets duration per work. User can use an already saved set or creates a new activity set. (**Figure 6**) User hits the show button and explores the calorical output rate. (**Figure 7**)
+User selects activity type and then selects an activity related to it and sets duration per work. User can use an already saved set or creates a new activity set. (**Figure 6**) User hits the show button and explores the calorical output rate. User hits button "back" and returns to My Activity. (**Figure 7**)
