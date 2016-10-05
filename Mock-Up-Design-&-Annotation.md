@@ -18,8 +18,16 @@ User enters required information in order to join the program. **Figure 2** show
 
 ![](http://i.imgur.com/ItuZzuV.jpg)
 
-User enters the main page  - also accessible via home icon on the top right corner of the page - and clicks one of the three functions listed such as My Food, My Activity and My History. (**Figure 3**)
+User enters the main page  - also accessible via home icon on the top right corner of the page - and clicks one of the three functions listed such as My Food, My Activity and My History. There are 3 icons - home, profile and trophy - at the top right corner of the page. (**Figure 3**)
 
 ![](http://i.imgur.com/wH45AI0.jpg)
 
-User can select one of the four meals listed such as Breakfast, Lunch, Dinner and Snacks. Then user searchs for the food related to that meal and assigns quantity per food. User can create a whole new meal or selects a meal already saved. (**Figure 4**)
+![](http://i.imgur.com/vqbfn8C.jpg)
+
+User can select four meals listed such as Breakfast, Lunch, Dinner and Snacks. Then user searchs for the food related to that meal and assigns quantity per food. User can create a whole new meal or selects a meal already saved. (**Figure 4**) User hits button "show" and sees the nutrition intake chart. (**Figure 5**) 
+
+![](http://i.imgur.com/BO5HHDV.jpg)
+
+![](http://i.imgur.com/UoCw4az.jpg)
+
+User selects activity type and then selects an activity related to it and sets duration per work. User can use an already saved set or creates a new activity set. (**Figure 6**) User hits the show button and explores the calorical output rate. (**Figure 7**)
