@@ -1,6 +1,6 @@
 # Work Flow
 
-The work flow for the project “Health Watch” includes the mock up designs and the detailed annotation of the user interfaces.
+The work flow for the project “Health Watch” includes the mock up designs and the detailed annotation among the user interfaces.
 
 ![](http://i.imgur.com/GIAHe7f.jpg)
 
