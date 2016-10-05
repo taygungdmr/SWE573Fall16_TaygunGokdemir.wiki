@@ -6,7 +6,7 @@ The work flow for the project “Health Watch” includes the mock up designs an
 
 **Figure 1** basically shows the main page for the web app ”Health Watch”. There is a simple text to lead the way for user to start program. User clicks the button “Join” and it leads the user to the sign up page. (Figure 2) If the user has already an account, he/she simply clicks the button “Sign In” and enters credentials - username and password - required.
 
-![](http://i.imgur.com/PGZHPmO.jpg)
+![](http://i.imgur.com/iaxLVbw.jpg)
 
 User enters required information in order to join the program. **Figure 2** shows the input fields such as Name, Username, Password, Age, Sex, Weight, Height, Goal Weight. Name and Username fields are limited up to 250 characters of string.  Password requires a combination of 6 numeric values – special characters not allowed. Age, Sex, Weight, Height and Goal Weight fields are formed as combobox type and have dropdown list within them with an appropriate range related the fields. 
 
