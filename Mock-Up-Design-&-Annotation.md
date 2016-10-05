@@ -34,4 +34,8 @@ User selects activity type and then selects an activity related to it and sets d
 
 ![](http://i.imgur.com/eVXTHU6.jpg)
 
-User hits the trophy icon on the top right corner of the page. 3 badges of trophies are listes as Bronze, Silver and Gold. User unlocks one trophy as loses a range of weight. User unlocks the gold one when he/she keeps it off the goal weight.
+User hits the trophy icon on the top right corner of the page. 3 badges of trophies are listes as Bronze, Silver and Gold. User unlocks one trophy as loses a range of weight. User unlocks the gold one when he/she keeps it off the goal weight. (**Figure 8**)
+
+![](http://i.imgur.com/oskCpJz.jpg)
+
+User hits the "user" icon on the top right of the page and profile page opens. User can edit any credential here and saves it. (**Figure 9**)
