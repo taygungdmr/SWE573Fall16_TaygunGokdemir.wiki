@@ -16,7 +16,7 @@ User enters required information in order to join the program. **Figure 2** show
 
 53.1 kg + 1.36 kg per inch over 5 feet       (woman)
 
-![](http://i.imgur.com/ItuZzuV.jpg)
+![](http://i.imgur.com/BrbUxJR.jpg)
 
 User enters the main page  - also accessible via home icon on the top right corner of the page - and clicks one of the three functions listed such as My Food, My Activity and My History. There are 3 icons - home, profile and trophy - at the top right corner of the page. (**Figure 3**)
 
