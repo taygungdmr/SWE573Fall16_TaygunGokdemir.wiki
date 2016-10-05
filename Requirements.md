@@ -1,4 +1,7 @@
+# High Level Requirements
+
 The refined requirements for the “Health Watch” project is shown below in detail. 
+
 1 – User encouraged to goal ideal weight
 
 1.1.	Calculate the ideal for one’s profile
