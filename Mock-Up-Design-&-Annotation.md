@@ -13,6 +13,7 @@ User enters required information in order to join the program. **Figure 2** show
 **Ideal Weight Calculator** uses D. R. Miller Formula (1983) which require one's age, sex and weight. User finds out ideal weight and submits it as goal weight. (If user weight is identical with ideal, still should submit it as goal weight to sustain that weight) The formula is explained below:
 
 56.2 kg + 1.41 kg per inch over 5 feet       (man)
+
 53.1 kg + 1.36 kg per inch over 5 feet       (woman)
 
 
