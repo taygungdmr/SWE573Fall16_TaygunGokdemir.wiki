@@ -31,3 +31,7 @@ User can select four meals listed such as Breakfast, Lunch, Dinner and Snacks. T
 ![](http://i.imgur.com/UoCw4az.jpg)
 
 User selects activity type and then selects an activity related to it and sets duration per work. User can use an already saved set or creates a new activity set. (**Figure 6**) User hits the show button and explores the calorical output rate. User hits button "back" and returns to My Activity. (**Figure 7**)
+
+![](http://i.imgur.com/eVXTHU6.jpg)
+
+User hits the trophy icon on the top right corner of the page. 3 badges of trophies are listes as Bronze, Silver and Gold. User unlocks one trophy as loses a range of weight. User unlocks the gold one when he/she keeps it off the goal weight.
