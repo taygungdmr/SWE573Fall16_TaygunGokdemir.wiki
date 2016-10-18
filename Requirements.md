@@ -42,6 +42,8 @@ The refined requirements for the “Health Watch” project is shown below in de
 
 4.1.3. - User should be able to save meal
 
+4.1.4. User should be able to see the nutritional trend of the meal in graph
+
 4.2. - User should select a saved meal
 
 4.3. - User should be able to edit meal information (deleting a saved meal etc.)
@@ -56,55 +58,27 @@ The refined requirements for the “Health Watch” project is shown below in de
 
 5.1.3. - User should be able to save the activity
 
+5.1.4. - User should be able to see the caloric output of the activity in graph
+
 5.2. - User should select a saved activity
 
 5.3. - User should be able to edit a saved activity session.
 
 6 - User should be able to see nutritional details on main page.
 
-6.1. - User should view
+6.1. - User should view existing nutritional intake daily (proteins, fat, iron, sugar etc.)
 
-7 - User should be 
+6.2. - User should select a time interval to view in a large scale of time
 
+7 - User should be able to calculate ideal weight during registration
 
-1.1.1.	-  User inputs personal info
+7.1. - User should set a goal weight identical to calculated ideal weight. 
 
-1.1.1.1.	– User inputs ID info (Name, Surname, Username, Birth of Date and Sex)
+8 - User should see the calorical output history
 
-1.1.1.2.	– User inputs/updates body info (Height and weight)
+9 - User should be encoured to achive or sustain his/her goal weight with gamification concept
 
-1.1.1.3.	– User inputs health history  (Diseases, allergies, operations, medicine and blood type)
+10 - User should be able to calculate BMI (Body Mass Index) rate
 
-1.1.2.	User inputs activity info
-
-1.1.2.1.	– User inputs dedicated training sessions (optional)
-
-1.1.2.2.	– User inputs daily activity (Walking, running, pushing wheel chair etc.)
-
-1.1.2.3.	User inputs duration for energy spent
-
-1.1.3.	– User inputs food consumed
-
-1.1.3.1.	– User can search variety of foods (from an external DB)
-
-1.1.3.2.	– User inputs quantity for the selected food
-
-1.1.4.	–  Browse Food History
-
-1.1.4.1.	– User can search his/her meal history (My Foods)
-
-1.1.4.1.1.	– User visits back to see calorie equivalents among food consumed before
-
-1.1.5.	– User explores the trend of nutritional and energy output for a given interval
-
-1.1.5.1.	-  User can pick the interval
-
-1.1.5.2.	– Calorie and nutrition input history
-
-1.1.6.	– Body Mass Index calculation on app
-
-1.1.6.1.	– User body info is required (1.1.1.2)
-
-1.1.6.2.	– The function of BMI is operated within software
-
+10.1 - User should provide updated height, weight and sex data
 
