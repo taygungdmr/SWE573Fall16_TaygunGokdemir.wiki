@@ -1,6 +1,6 @@
 # **1.Abstract**
 
-## # 1.1.Objective
+## 1.1.Objective
 
 The objective of this document is to provide an overview of the system design method, design patterns, design models such as black and white box models, design of components for the "Health Watch" web application project for Swe 573 Software Development Practice.
 
