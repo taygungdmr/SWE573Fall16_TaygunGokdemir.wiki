@@ -17,7 +17,9 @@ The general annotations of what has to be achieved within the scope of the proje
 * Height
 * Weight
 * Notes: Goals, desired weight, nutrition, etc.
-
+2. User must be able to update profile information as they gain or lose weight.
+3. User will be search food consumption to save as a meal as well as the activity spent throughout the day.
+4. Nutritional and calorical trend will be displayed in the dashboard in order to inform the user daily. History of data - within the range of time interval selected - will be also selected by the user.
 
 
 
