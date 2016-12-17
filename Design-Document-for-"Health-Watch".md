@@ -24,7 +24,7 @@ The general annotations of what has to be achieved within the scope of the proje
 
 4. Nutritional and calorical trend will be displayed in the dashboard in order to inform the user daily. History of data - within the range of time interval selected - will be also selected by the user.
 
-The detailed requirements document can be found [here](https://github.com/taygungdmr/SWE573Fall16_TaygunGokdemir/wiki/Software-Requirements-Elicitation).
+The detailed requirements elicitation can be found [here](https://github.com/taygungdmr/SWE573Fall16_TaygunGokdemir/wiki/Software-Requirements-Elicitation).
 
 
 
