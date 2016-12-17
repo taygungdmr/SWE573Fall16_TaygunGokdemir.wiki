@@ -8,6 +8,14 @@ The objective of this document is to provide an overview of the system design me
 
 The scope of the "Health Watch" project is to develop a web application to provide a platform for users to input their daily food consumption and activity logs in order to track nutritional intake and calorical output trends. User should be able to save meals according to the food consumption entered and save daily activity logs according to the activity spent through out the day. System is functioning for only registerated visitors (users) and has a gamification and reporting system to alert user on dangerous and healthy times as well as the graphical visualization of the nutiritional intake and calorical output.
 
+# **2. OS and System Requirements **
+
+## 2.1. Operating Systems Supported
+
+The purpose of the "Health Watch" project is to develope a web application running on an object oriented programming language Java. This application should work on Windows OS and use Tomcat and MySQL Database.
+
+## 2.2. System Requirements
+
 The general annotations of what has to be achieved within the scope of the project has given below.
 
 1. The user will be able to register to the system with the credential provided such as:
