@@ -34,5 +34,17 @@ The general annotations of what has to be achieved within the scope of the proje
 
 The detailed requirements elicitation can be found [here](https://github.com/taygungdmr/SWE573Fall16_TaygunGokdemir/wiki/Software-Requirements-Elicitation).
 
+# 3. Known Issues, Limitations and Restrictions
+
+## 3.1.Known Issues
+
+3.1.1. **Save Functionality:** Saving added meals and activities functionality is not implemented due to the time restriction and lack of development knowledge.
+
+3.1.2. **My Profile, My Food and My Activity Pages:** My Profile, My Food and My Activity pages are not added due to the time restriction and lack of development knowledge.
+
+3.1.3. **My History:** My History page is not added on the application. It was also intented to implement graphical visualization of the nutritional intake and calorical output to display the trend within the selected time interval by the user.
+
+
+
 
 
