@@ -14,6 +14,6 @@ The scope and general requirements (and the detailed elicitation) can be found o
 
 System architecture diagram can be found below:
 
-<a href="http://imgur.com/0eQlaYl"><img src="http://i.imgur.com/0eQlaYl.jpg" title="source: imgur.com" /></a>
+<a href="http://imgur.com/V9KwaMK"><img src="http://i.imgur.com/V9KwaMK.jpg" title="source: imgur.com" /></a>
 
 
