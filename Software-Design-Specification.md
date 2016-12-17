@@ -22,3 +22,11 @@ This model shows the environment behavioral of the which the system is  to be im
 UML is especially constructed in two domains which are:
 * UML Analysis Modelling – User model and structural modelling views.
 * UML Design Modelling – Behavioral and implementation modelling views.
+
+The use-case diagrams which covers the main functionalities for “Health Watch” web application are shown below.
+
+**Actors**
+
+_1. Registered User_
+
+_2. System_
