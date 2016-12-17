@@ -16,4 +16,9 @@ System architecture diagram can be found below:
 
 <a href="http://imgur.com/V9KwaMK"><img src="http://i.imgur.com/V9KwaMK.jpg" title="source: imgur.com" /></a>
 
+## 2.2. Environmental Model View
 
+This model shows the environment behavioral of the which the system is  to be implemented. Unified Modelling Language also known as UML, allows a designer to describe the associated software system with figures and analysis modelling approach.
+UML is especially constructed in two domains which are:
+* UML Analysis Modelling – User model and structural modelling views.
+* UML Design Modelling – Behavioral and implementation modelling views.
