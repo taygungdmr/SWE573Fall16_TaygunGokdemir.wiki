@@ -12,7 +12,7 @@ The scope of the "Health Watch" project is to develop a web application to provi
 
 ## 2.1. Operating Systems Supported
 
-The purpose of the "Health Watch" project is to develope a web application running on an object oriented programming language Java. Spring framework's rest api framework "Spring Boot" is used in this project. This application should work on Windows OS and use Tomcat and MySQL Database.
+The purpose of the "Health Watch" project is to develope a web application running on an object oriented programming language Java. This application should work on Windows OS and use Tomcat and MySQL Database.
 
 ## 2.2. System Requirements
 
@@ -38,15 +38,20 @@ The detailed requirements elicitation can be found [here](https://github.com/tay
 
 ## 3.1.Known Issues
 
-3.1.1. **Save Functionality:** Saving added meals and activities functionality is not implemented due to the time restriction and lack of development knowledge.
+**3.1.1. Save Functionality:** Saving added meals and activities functionality is not implemented due to the time restriction and lack of development knowledge.
 
-3.1.2. **My Profile, My Food and My Activity Pages:** My Profile, My Food and My Activity pages are not added due to the time restriction and lack of development knowledge.
+**3.1.2. My Profile, My Food and My Activity Pages:** My Profile, My Food and My Activity pages are not added due to the time restriction and lack of development knowledge.
 
-3.1.3. **My History:** My History page is not added on the application. It was also intented to implement graphical visualization of the nutritional intake and calorical output to display the trend within the selected time interval by the user.
+**3.1.3. My History:** My History page is not added on the application. It was also intented to implement graphical visualization of the nutritional intake and calorical output to display the trend within the selected time interval by the user.
 
-3.1.4. **Recipe:** Recipe functionality is not added. It was intented to be a feature for a user to create original food selection which is not listed in the food API such as Karniyarik or Iskender Kebab.
+**3.1.4. Recipe:** Recipe functionality is not added. It was intented to be a feature for a user to create original food selection which is not listed in the food API such as Karniyarik or Iskender Kebab.
 
-3.1.5. **In Memory:** Activity List is stored as in memory database system within the Java Project. 
+**3.1.5. In Memory:** Activity List is stored as in memory database system within the Java Project instead of a local MySQL Database. 
+
+**3.2. Dependencies**
+
+Spring Boot framework is used to build the project for the server side. JavaScript frame work is used for the web application side.
+
 
 
 
