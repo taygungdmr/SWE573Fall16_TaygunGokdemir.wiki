@@ -12,7 +12,7 @@ The scope of the "Health Watch" project is to develop a web application to provi
 
 ## 2.1. Operating Systems Supported
 
-The purpose of the "Health Watch" project is to develope a web application running on an object oriented programming language Java. This application should work on Windows OS and use Tomcat and MySQL Database.
+The purpose of the "Health Watch" project is to develope a web application running on an object oriented programming language Java. Spring framework's rest api framework "Spring Boot" is used in this project. This application should work on Windows OS and use Tomcat and MySQL Database.
 
 ## 2.2. System Requirements
 
@@ -46,7 +46,7 @@ The detailed requirements elicitation can be found [here](https://github.com/tay
 
 3.1.4. **Recipe:** Recipe functionality is not added. It was intented to be a feature for a user to create original food selection which is not listed in the food API such as Karniyarik or Iskender Kebab.
 
-3.1.5. **
+3.1.5. **In Memory:** Activity List is stored as in memory database system within the Java Project. 
 
 
 
