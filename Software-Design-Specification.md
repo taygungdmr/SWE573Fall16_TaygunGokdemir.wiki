@@ -23,10 +23,21 @@ UML is especially constructed in two domains which are:
 * UML Analysis Modelling – User model and structural modelling views.
 * UML Design Modelling – Behavioral and implementation modelling views.
 
+### 2.2.1. Use-Case Diagrams
+
 The use-case diagrams which covers the main functionalities for “Health Watch” web application are shown below.
 
 **Actors**
 
 _1. Registered User_
 
+_User who provided valid credentials in order to join the program._
+
 _2. System_
+
+_The "Health Watch" web application itself. _
+
+**Registered User Use-Case Diagram**
+
+<a href="http://imgur.com/HTacTE2"><img src="http://i.imgur.com/HTacTE2.jpg" title="source: imgur.com" /></a>
+
