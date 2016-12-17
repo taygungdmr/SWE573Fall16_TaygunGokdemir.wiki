@@ -8,6 +8,12 @@ The purpose of this design specification document is to give a low-level represe
 
 The scope and general requirements (and the detailed elicitation) can be found on [System Release Document for "Health Watch" ](https://github.com/taygungdmr/SWE573Fall16_TaygunGokdemir/wiki/Software-Release-Document-for-%22Health-Watch%22)
 
+# 2. System Architecture Description
 
+## 2.1. Overview of Components
+
+System architecture diagram can be found below:
+
+![](http://imgur.com/v8W6cmB)
 
 
