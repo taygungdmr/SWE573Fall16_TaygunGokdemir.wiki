@@ -39,5 +39,5 @@ _The "Health Watch" web application itself. _
 
 **Registered User Use-Case Diagram**
 
-<a href="http://imgur.com/HTacTE2"><img src="http://i.imgur.com/HTacTE2.jpg" title="source: imgur.com" /></a>
+<a href="http://imgur.com/r2Ml5ZT"><img src="http://i.imgur.com/r2Ml5ZT.jpg" title="source: imgur.com" /></a>
 
