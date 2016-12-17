@@ -41,3 +41,7 @@ _The "Health Watch" web application itself. _
 
 <a href="http://imgur.com/219Ijy5"><img src="http://i.imgur.com/219Ijy5.png" title="source: imgur.com" /></a>
 
+**System Use-Case Diagram**
+
+
+
