@@ -44,7 +44,9 @@ The detailed requirements elicitation can be found [here](https://github.com/tay
 
 3.1.3. **My History:** My History page is not added on the application. It was also intented to implement graphical visualization of the nutritional intake and calorical output to display the trend within the selected time interval by the user.
 
+3.1.4. **Recipe:** Recipe functionality is not added. It was intented to be a feature for a user to create original food selection which is not listed in the food API such as Karniyarik or Iskender Kebab.
 
+3.1.5. **
 
 
 
