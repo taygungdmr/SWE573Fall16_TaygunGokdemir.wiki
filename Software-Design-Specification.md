@@ -2,7 +2,11 @@
 
 ## 1.1. Abstract
 
-The purpose of this design specification document is to give a low-level representation for the "Health Watch" web application. It is intented to give the reader a detailed description about the core working principles i.e. structure and design of each componenet of the "Health Watch" system.
+The purpose of this design specification document is to give a low-level representation for the "Health Watch" web application. It is intented to give the reader a detailed description about the core working principles i.e. structure and design of each component of the "Health Watch" system.
+
+## 1.2. Scope
+
+The scope and general requirements (and the detailed elicitation) can be found on [System Release Document for "Health Watch" ](https://github.com/taygungdmr/SWE573Fall16_TaygunGokdemir/wiki/Software-Release-Document-for-%22Health-Watch%22)
 
 
 
