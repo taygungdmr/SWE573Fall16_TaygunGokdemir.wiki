@@ -48,7 +48,7 @@ The detailed requirements elicitation can be found [here](https://github.com/tay
 
 **3.1.5. In Memory:** Activity List is stored as in memory database system within the Java Project instead of a local MySQL Database. 
 
-**3.2. Dependencies**
+## **3.2. Dependencies**
 
 Spring Boot framework is used to build the project for the server side. JavaScript frame work is used for the web application side.
 
