@@ -88,3 +88,7 @@ The UML Activity Diagram for "My Food" page can be found below.
 The UML Activty Diagram for "My Activty Page" can be found below.
 
 <a href="http://imgur.com/RSMgIPa"><img src="http://i.imgur.com/RSMgIPa.png" title="source: imgur.com" /></a>
+
+#### 2.3.5.4. My Recipe Page
+
+<a href="http://imgur.com/9GrTZsK"><img src="http://i.imgur.com/9GrTZsK.png" title="source: imgur.com" /></a>
