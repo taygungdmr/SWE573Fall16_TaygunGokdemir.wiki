@@ -63,3 +63,5 @@ The below user interface diagram is represented with the respect of the mock-up 
 
 <a href="http://imgur.com/9uOaB1P"><img src="http://i.imgur.com/9uOaB1P.png" title="source: imgur.com" /></a>
 
+The detailed mock up design document can be found [here.](https://github.com/taygungdmr/SWE573Fall16_TaygunGokdemir/wiki/Mock-Up-Design-&-Annotation)
+
