@@ -73,7 +73,13 @@ The UML Sequence Diagram for associated pages within the "Health Watch" web appl
 
 #### 2.3.5.1. Sign Up Page
 
+The UML Activity Diagram for "Sign Up" page can be found below.
+
 <a href="http://imgur.com/bh0Ol1o"><img src="http://i.imgur.com/bh0Ol1o.png" title="source: imgur.com" /></a>
 
+#### 2.3.5.2. My Food Page
 
+The UML Activity Diagram for "My Food" page can be found below.
+
+<a href="http://imgur.com/qcBLBoD"><img src="http://i.imgur.com/qcBLBoD.png" title="source: imgur.com" /></a>
 
