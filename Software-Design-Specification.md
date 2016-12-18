@@ -51,7 +51,7 @@ _The "Health Watch" web application itself. _
 
 MySQL Database is intented to be used however in memory database within the project is integrated instead. Although, the entity-realtionship diagram for the intented local MySQL database notation can be found below.
 
-<a href="http://imgur.com/11VKhS8"><img src="http://i.imgur.com/11VKhS8.png" title="source: imgur.com" /></a>
+<a href="http://imgur.com/4tZ8kO0"><img src="http://i.imgur.com/4tZ8kO0.png" title="source: imgur.com" /></a>
 
 
 
