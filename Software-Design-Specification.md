@@ -69,3 +69,11 @@ The detailed mock up design document can be found [here.](https://github.com/tay
 
 The UML Sequence Diagram for associated pages within the "Health Watch" web application can be found [here.](https://github.com/taygungdmr/SWE573Fall16_TaygunGokdemir/wiki/UML-Sequence-Diagrams)
 
+### 2.3.5. UML Activity Diagram
+
+#### 2.3.5.1. Sign Up Page
+
+<a href="http://imgur.com/bh0Ol1o"><img src="http://i.imgur.com/bh0Ol1o.png" title="source: imgur.com" /></a>
+
+
+
