@@ -65,3 +65,7 @@ The below user interface diagram is represented with the respect of the mock-up 
 
 The detailed mock up design document can be found [here.](https://github.com/taygungdmr/SWE573Fall16_TaygunGokdemir/wiki/Mock-Up-Design-&-Annotation)
 
+### 2.3.4. UML Sequence Diagram
+
+The UML Sequence Diagram for associated pages within the "Health Watch" web application can be found [here.](https://github.com/taygungdmr/SWE573Fall16_TaygunGokdemir/wiki/UML-Sequence-Diagrams)
+
