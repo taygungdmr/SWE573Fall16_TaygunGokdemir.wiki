@@ -2,21 +2,20 @@
 
 **1- Registration Function**
 
-![](http://i.imgur.com/qgiYZRP.jpg)
+<a href="http://imgur.com/JLajaMA"><img src="http://i.imgur.com/JLajaMA.png" title="source: imgur.com" /></a>
 
 **2- Login Function**
 
-![](http://i.imgur.com/GGtl4CB.jpg)
-
+<a href="http://imgur.com/DytguRA"><img src="http://i.imgur.com/DytguRA.png" title="source: imgur.com" /></a>
 **3- MyFood Function**
 
-![](http://i.imgur.com/IgKlAA6.jpg)
+<a href="http://imgur.com/uEtePXU"><img src="http://i.imgur.com/uEtePXU.png" title="source: imgur.com" /></a>
 
 **4- MyActivity Function**
 
-![](http://i.imgur.com/MkwpmoL.jpg)
+<a href="http://imgur.com/8XfJ6cB"><img src="http://i.imgur.com/8XfJ6cB.png" title="source: imgur.com" /></a>
 
 **5- MyHistory Function**
 
-![](http://i.imgur.com/IVW9WXd.jpg)
+<a href="http://imgur.com/YQG5wBE"><img src="http://i.imgur.com/YQG5wBE.png" title="source: imgur.com" /></a>
 
