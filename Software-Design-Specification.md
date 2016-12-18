@@ -53,5 +53,13 @@ MySQL Database is intented to be used however in memory database within the proj
 
 <a href="http://imgur.com/4tZ8kO0"><img src="http://i.imgur.com/4tZ8kO0.png" title="source: imgur.com" /></a>
 
+### 2.3.2. Web Service
 
+Implementation to provide the backend functionalities are used by Spring Boot Framework. The Model View Controller pattern is used.
+
+### 2.3.3. User Interface
+
+The below user interface diagram is represented with the respect of the mock-up diagrams.
+
+<a href="http://imgur.com/9uOaB1P"><img src="http://i.imgur.com/9uOaB1P.png" title="source: imgur.com" /></a>
 
