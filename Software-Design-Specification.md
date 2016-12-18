@@ -45,3 +45,13 @@ _The "Health Watch" web application itself. _
 
 <a href="http://imgur.com/4vlsiTa"><img src="http://i.imgur.com/4vlsiTa.png" title="source: imgur.com" /></a>
 
+## 2.3.Structure and Relationships
+
+### 2.3.1. Database 
+
+MySQL Database is intented to be used however in memory database within the project is integrated instead. Although, the entity-realtionship diagram for the intented local MySQL database notation can be found below.
+
+<a href="http://imgur.com/11VKhS8"><img src="http://i.imgur.com/11VKhS8.png" title="source: imgur.com" /></a>
+
+
+
