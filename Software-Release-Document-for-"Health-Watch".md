@@ -32,6 +32,8 @@ The general annotations of what has to be achieved within the scope of the proje
 
 4. Nutritional and calorical trend will be displayed in the dashboard in order to inform the user daily. History of data - within the range of time interval selected - will be also selected by the user.
 
+5. BMI should be calculated by user's weight and height input. 
+
 The detailed requirements elicitation can be found [here](https://github.com/taygungdmr/SWE573Fall16_TaygunGokdemir/wiki/Software-Requirements-Elicitation).
 
 # 3. Known Issues, Limitations and Restrictions
