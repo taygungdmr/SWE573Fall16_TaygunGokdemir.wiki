@@ -3,3 +3,5 @@ The purpose of the project is to provide a web application that tracks one’s h
 The **Software Specification Document** can be found [here.](https://github.com/taygungdmr/SWE573Fall16_TaygunGokdemir/wiki/Software-Design-Specification)
 
 The correspoding **Software Release Document** also can be found [here.](https://github.com/taygungdmr/SWE573Fall16_TaygunGokdemir/wiki/Software-Release-Document-for-%22Health-Watch%22)
+
+The project plan for "Health Watch" project can be found [here.](https://onedrive.live.com/?cid=C30E3D569DF52CA1&id=C30E3D569DF52CA1%21963&parId=C30E3D569DF52CA1%21877&o=OneUp)
